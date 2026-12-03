@@ -9,7 +9,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
   <link rel="stylesheet" href="./css/style.css" />
   <link rel="stylesheet" href="./css/hero.css" />
-  <link rel="stylesheet" href="./css/footer.css"/>
+  <link rel="stylesheet" href="./css/footer.css" />
+  <link rel="stylesheet" href="./css/main.css" />
 
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -17,7 +18,7 @@
 <body>
 
 <header class="site-header">
-  <nav class="nav-inner">
+  <nav class="nav-inner"> 
 
     <!-- Logo -->
     <a href="#" class="nav-logo">BlogTech</a>
@@ -37,14 +38,13 @@
       </button>
     </div>
 
-    <!--Menu Hamburger-->
     <button class="btn-hamburger">
-      <span class="material-symbols-outlined">menu</span>
+        <span class="material-symbols-outlined">menu</span>
     </button>
+
   </nav>
 </header>
 
-<!--Adicionando uma nova tag main, com a seção hero que foi adicionado no link rel-->
 <main>
   <section class="hero-section" id="inicio">
     <div class="hero-container">
@@ -66,7 +66,132 @@
     </div>
   </section>
 
-  <footer class="site-footer">
+  <!-- Seção de conteúdo principal: grade de artigos e barra lateral (Prática 03) -->
+  <section class="main-section">
+    <div class="content-container">
+      <!---grade de artigos-->
+      <div class="post-container">
+
+        <article class="post-card">
+          <img src="img/post1.jpg" alt="Cena de filme aesthetic verão">
+
+          <div class="post-content">
+            <span class="post-date">12 de Agosto</span>
+            <h2>Canadá</h2>
+            <p>O Canadá encanta por suas paisagens naturais, com enormes florestas, lagos cristalinos e montanhas impressionantes. Destacam-se cidades como Toronto, Vancouver e Quebec, além das famosas Cataratas do Niágara.</p>
+
+            <a href="">Leia mais...</a>
+          </div>
+        </article>
+
+        <article class="post-card">
+          <img src="img/post2.jpg" alt="Cena de filme aesthetic verão">
+
+          <div class="post-content">
+            <span class="post-date">12 de Agosto</span>
+            <h2>Suiça</h2>
+            <p>A Suíça é conhecida pelos Alpes, lagos e cidades charmosas. É um destino perfeito para quem gosta de neve, trilhas e belas paisagens, além de poder conhecer lugares como Zurique, Genebra e Lucerna.</p>
+
+            <a href="">Leia mais...</a>
+          </div>
+        </article>
+
+        <article class="post-card">
+          <img src="img/post3.jpg" alt="Cena de filme aesthetic verão">
+
+          <div class="post-content">
+            <span class="post-date">12 de Agosto</span>
+            <h2>Coreia do Sul</h2>
+            <p>A Coreia do Sul mistura tradição e modernidade. Em Seul, os turistas podem visitar palácios históricos, mercados e bairros modernos, enquanto outras regiões oferecem templos, praias e belas paisagens.</p>
+
+            <a href="">Leia mais...</a>
+          </div>
+        </article>
+
+        <article class="post-card">
+          <img src="img/post5.jpg" alt="Cena de filme aesthetic verão">
+
+          <div class="post-content">
+            <span class="post-date">12 de Agosto</span>
+            <h2>Noruéga</h2>
+            <p>A Noruega impressiona com seus fiordes, montanhas e cachoeiras. Cidades como Oslo, Bergen e Tromsø são ótimos pontos de partida para explorar a natureza e, no norte, observar a aurora boreal.</p>
+
+            <a href="">Leia mais...</a>
+          </div>
+        </article>
+
+         <article class="post-card">
+          <img src="img/post6.jpg" alt="Cena de filme aesthetic verão">
+
+          <div class="post-content">
+            <span class="post-date">12 de Agosto</span>
+            <h2>Finlândia</h2>
+            <p>A Finlândia é famosa por suas paisagens tranquilas, florestas e milhares de lagos. No norte, a Lapônia atrai visitantes que querem conhecer a aurora boreal e experimentar o clima de inverno.</p>
+
+            <a href="">Leia mais...</a>
+          </div>
+        </article>
+
+        <article class="post-card">
+          <img src="img/post4.jpg" alt="Cena de filme aesthetic verão">
+
+          <div class="post-content">
+            <span class="post-date">12 de Agosto</span>
+            <h2>Rússia</h2>
+            <p>A Rússia possui uma enorme diversidade cultural e paisagística. Moscou e São Petersburgo se destacam pela arquitetura, museus e palácios, enquanto regiões como a Sibéria oferecem paisagens naturais surpreendentes.</p>
+
+            <a href="">Leia mais...</a>
+          </div>
+        </article>
+      </div>
+
+      <!---Barra lateral-->
+        <aside class="side-bar">
+            <div class="form-container">
+              <h3>Fique por dentro</h3>
+              <p>
+                Receba curadorias exclusivas sobre design e tecnologia
+                diretamente no seu e-mail
+              </p>
+
+              <input type="email" name="email" id="email" />
+              <button class="btn-email">Inscrever-se</button>
+            </div>
+
+            <div class="categories-container">
+              <h3>Categorias</h3>
+
+              <ul>
+                <li>
+                  <span class="title-category">Design</span>
+                  <span class="badge-category">24</span>
+                </li>
+                <li>
+                  <span class="title-category">Tecnologia</span>
+                  <span class="badge-category">18</span>
+                </li>
+                <li>
+                  <span class="title-category">Carreira</span>
+                  <span class="badge-category">12</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="editor-container">
+              <img src="" alt="Foto do editor chefe" />
+              <h4>Gabriel Lima</h4>
+              <span>Editor Chefe</span>
+              <p>
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Est
+                quo, laboriosam eveniet impedit amet, a nesciunt explicabo.
+              </p>
+            </div>
+          </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
   <div class="footer-container">
     <a href="./index.html" class="footer-brand"> BlogTech </a>
 
@@ -78,19 +203,16 @@
 
     <p class="footer-copy">© 2026 BlogTech. Todos os direitos reservados.</p>
   </div>
-</footer> 
+</footer>
 
-  <!-- Seção de conteúdo principal: grade de artigos e barra lateral (Prática 03) -->
-</main>
-
-    <!--Código Jarva Script agora / para poder ter a interação do externo(pessoa) com o site/buttons-->
-  <script>
+<script>
     let menu = document.querySelector(".btn-hamburger");
     let nav = document.querySelector(".nav-inner");
 
     menu.addEventListener("click", () => {
-      nav.classList.toggle("open");
-    })
-  </script>
+        nav.classList.toggle("open");
+    });
+</script>
+
 </body>
 </html>
